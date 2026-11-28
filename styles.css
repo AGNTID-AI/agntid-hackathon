@@ -1098,16 +1098,27 @@ details {
   margin-bottom:0;
 }
 .category-demo-link {
-  display:block;
-  margin-top:20px;
-  padding-top:18px;
-  border-top:1px solid var(--line);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+  margin:0 0 26px;
+  padding:18px 20px;
+  border:2px solid var(--accent);
+  border-radius:9px;
+  background:var(--accent-soft);
   color:var(--accent);
-  font-size:15.6px;
-  font-weight:650;
+  font-size:18.2px;
+  font-weight:750;
+  line-height:1.4;
+  box-shadow:0 10px 30px color-mix(in srgb,var(--accent) 12%,transparent);
 }
 .category-demo-link:hover {
-  text-decoration:underline;
+  background:color-mix(in srgb,var(--accent-soft) 65%,var(--accent));
+}
+.category-demo-arrow {
+  flex:0 0 auto;
+  font-size:26px;
 }
 .journey-row {
   gap:50px;
