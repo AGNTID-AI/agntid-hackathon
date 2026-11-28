@@ -83,6 +83,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible {
   display:none!important}
 :root[data-theme="dark"] .theme-logo-dark {
   display:block!important}
+.diagram-link-dark,.diagram-full-dark {
+  display:none!important}
+:root[data-theme="dark"] .diagram-link-light,:root[data-theme="dark"] .diagram-full-light {
+  display:none!important}
+:root[data-theme="dark"] .diagram-link-dark {
+  display:block!important}
+:root[data-theme="dark"] .diagram-full-dark {
+  display:inline!important}
 .brand-label {
   border-left:1px solid var(--line);
   padding-left:24px;
