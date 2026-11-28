@@ -4,24 +4,18 @@ Public attendee page for the AgntID Agent Security Challenge, 28 November 2026, 
 
 **Live URL:** https://agntid-ai.github.io/agntid-hackathon/
 
-## Update videos and links
+## Update event links
 
 Edit [`event-config.js`](event-config.js) in GitHub and commit to `main`. GitHub Pages republishes automatically. No build or dependency installation is needed.
 
 | Field | What to paste |
 | --- | --- |
-| `introVideo` | Intro YouTube watch/share URL or video ID |
-| `challengeVideo` | Challenge YouTube watch/share URL or video ID |
-| `discordUrl` | Public attendee Discord invite |
-| `teamsUrl` | Public attendee Microsoft Teams invite/channel URL |
+| `slackUrl` | Public attendee Slack workspace invite |
 | `submissionUrl` | Google Form share URL |
 | `gettingStartedUrl` | Optional public setup guide URL |
 | `submissionDeadline` | Final deadline including date, time, and timezone |
-| `announcement` | Short event update shown near the top |
 
 Keep unavailable URL fields as empty strings (`""`). Attendees will see a clearly labeled coming-soon message and an invitation-email fallback. Do not add fake or example URLs. Replace the deadline text when confirmed; the hackathon end time is not assumed to be the submission deadline.
-
-YouTube uploads may be unlisted, but must allow embedding. An unlisted video linked on this public page is accessible to anyone with the page URL. Players use youtube-nocookie.com and load only after the attendee clicks. A direct YouTube link is also available once configured.
 
 Supported channel hosts are listed in `site.js`. If an official invite uses another domain, verify it before extending that list.
 
@@ -29,8 +23,8 @@ Supported channel hosts are listed in `site.js`. If an official invite uses anot
 
 - `index.html`: attendee copy, event date/time, challenge categories, FAQs.
 - `styles.css`: responsive design.
-- `event-config.js`: videos, external event links, deadline, announcement.
-- `site.js`: video loading and link rendering.
+- `event-config.js`: external event links and deadline.
+- `site.js`: validated event links and challenge interactions.
 - `assets/`: local AgntID branding.
 
 ## Publish
@@ -49,7 +43,7 @@ Serve this directory with any static HTTP server, for example `python3 -m http.s
 
 ## Brand assets
 
-The full AgntID logo is reused from the existing marketing site assets; the icon and favicon are from the AgntID homepage assets. Colors follow the marketing site's dark palette and mint accent (`#4FD1A1`). No attendee or organizer personal information is included.
+The light- and dark-theme AgntID logos are the official `logo-full.svg` and `logo-full-darkmode.svg` assets from the AgntID homepage. The icon and favicon are also from the homepage assets. Colors follow the marketing site's palette and mint accent (`#4FD1A1`). No attendee or organizer personal information is included.
 
 ### Added illustrations
 
