@@ -2,7 +2,7 @@
 
 Public attendee page for the AgntID Agent Security Challenge, 28 November 2026, 11:00 AM–3:00 PM IST.
 
-**Live URL:** https://agntid-ai.github.io/agntid-hackathon/
+**Live URL:** https://agntid-ai.github.io/agntid-hackathon/nov-28/
 
 ## Update event links
 
@@ -21,7 +21,7 @@ Supported channel hosts are listed in `site.js`. If an official invite uses anot
 
 ## Edit page content
 
-- `index.html`: attendee copy, event date/time, challenge categories, FAQs.
+- `nov-28/index.html`: attendee copy, event date/time, challenge categories, FAQs.
 - `styles.css`: responsive design.
 - `event-config.js`: external event links and deadline.
 - `site.js`: validated event links and challenge interactions.
@@ -39,7 +39,7 @@ Event copy and categories are based on the public event: https://luma.com/voramo
 
 ## Preview
 
-Serve this directory with any static HTTP server, for example `python3 -m http.server 4173`, then open http://localhost:4173 .
+Serve this directory with any static HTTP server, for example `python3 -m http.server 4173`, then open http://localhost:4173/nov-28/ .
 
 ## Brand assets
 
